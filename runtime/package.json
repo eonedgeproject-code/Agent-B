@@ -1,0 +1,46 @@
+{
+  "name": "@agentb/runtime",
+  "version": "0.1.0",
+  "description": "Agent runtime infrastructure for AgentB coordination on Solana",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "bin": { "agentb-runtime": "dist/bin/agentb-runtime.js", "agentb": "dist/bin/agentb-runtime.js" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.mjs", "require": "./dist/index.js" } },
+  "files": ["dist", "idl", "README.md"],
+  "scripts": {
+    "prebuild": "npm run build --prefix ../sdk && node scripts/copy-idl.js",
+    "build": "tsup src/index.ts src/bin/agentb-runtime.ts src/bin/daemon.ts --format cjs,esm --dts --clean --external openai --external better-sqlite3 --external ioredis --external @solana/spl-token --external ws --external discord.js --external edge-tts --external @modelcontextprotocol/sdk",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run build --prefix ../sdk",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "benchmark": "npx tsx scripts/run-benchmarks.ts"
+  },
+  "keywords": ["solana", "agent", "runtime", "llm", "autonomous", "mcp"],
+  "author": "AgentB",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@agentb/sdk": "file:../sdk",
+    "@coral-xyz/anchor": "^0.32.1",
+    "@modelcontextprotocol/sdk": "^1.4.0",
+    "@solana/web3.js": "^1.95.0",
+    "better-sqlite3": "^11.0.0",
+    "discord.js": "^14.16.0",
+    "edge-tts": "^1.0.0",
+    "ioredis": "^5.4.0",
+    "ollama": "^0.5.0",
+    "openai": "^6.22.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.0.0",
+    "@types/node": "^20.0.0",
+    "@types/ws": "^8.5.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}

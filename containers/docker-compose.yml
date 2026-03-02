@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  agentb-desktop:
+    build: ./desktop
+    ports:
+      - "6080:6080"    # noVNC
+      - "5900:5900"    # VNC
+      - "8090:8090"    # REST API
+    environment:
+      - VNC_PASSWORD=agentb
+      - RESOLUTION=1280x720
+    volumes:
+      - desktop-data:/home/user
+    restart: unless-stopped
+
+volumes:
+  desktop-data:

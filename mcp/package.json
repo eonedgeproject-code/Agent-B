@@ -1,0 +1,28 @@
+{
+  "name": "@agentb/mcp",
+  "version": "0.1.0",
+  "description": "Model Context Protocol server for AgentB — exposes protocol operations as MCP tools",
+  "main": "dist/index.cjs",
+  "types": "dist/index.d.ts",
+  "bin": { "agentb-mcp": "./dist/index.js" },
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "prebuild": "npm run build --prefix ../sdk && npm run build --prefix ../runtime",
+    "build": "tsup",
+    "test": "node --import tsx --test src/**/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["solana", "mcp", "model-context-protocol", "agents"],
+  "author": "AgentB",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@agentb/runtime": "file:../runtime",
+    "@agentb/sdk": "file:../sdk",
+    "@modelcontextprotocol/sdk": "^1.4.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": { "tsup": "^8.0.0", "tsx": "^4.0.0", "typescript": "^5.0.0" },
+  "engines": { "node": ">=18.0.0" }
+}

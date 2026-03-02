@@ -1,0 +1,1 @@
+// event-dashboard example — implementation

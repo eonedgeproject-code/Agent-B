@@ -1,0 +1,62 @@
+# Rust
+target/
+**/*.rs.bk
+*.pdb
+
+# Anchor
+.anchor
+test-ledger/
+.DS_Store
+
+# C build artifacts
+*.o
+*.a
+*.so
+*.exe
+*.out
+build/
+bin/
+obj/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keys (CRITICAL - never commit private keys)
+*.json
+!.mcp.json
+!Anchor.toml
+!package.json
+!tsconfig.json
+!runtime/idl/*.json
+!docs/api-baseline/*.json
+!scripts/idl/*.json
+!tests/fixtures/*.json
+!containers/desktop/seccomp.json
+id.json
+deploy/
+keys/
+
+# Testing
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Build artifacts
+sdk/dist/
+runtime/dist/
+mcp/dist/
+docs-mcp/dist/
+demo-app/dist/
+
+# AI assistants
+.codex/
+.cursor/
+.claude/

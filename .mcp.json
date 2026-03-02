@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agentb-mcp": {
+      "command": "npx",
+      "args": ["agentb-mcp", "--transport", "stdio"]
+    },
+    "agentb-docs": {
+      "command": "npx",
+      "args": ["agentb-docs-mcp", "--transport", "stdio"]
+    }
+  }
+}
