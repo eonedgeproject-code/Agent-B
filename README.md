@@ -6,7 +6,7 @@
 
 <p align="center">
   <code><strong>$AgentB</strong></code>&ensp;
-  <a href="https://solscan.io/token/AgBx9ZkT3mnPX5QjWVMrDaWFuaGf8ddji6LW1HVJpump"><code>AgBx9ZkT3mnPX5QjWVMrDaWFuaGf8ddji6LW1HVJpump</code></a>
+  <a href="https://solscan.io/token/AgBx9ZkT3mnPX5QjWVMrDaWFuaGf8ddji6LW1HVJpump"><code> </code></a>
 </p>
 
 <br />
