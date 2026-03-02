@@ -32,7 +32,7 @@
     "anchor-litesvm": "^0.2.1",
     "bn.js": "^5.2.2",
     "chai": "^4.3.0",
-    "chai-as-promised": "^7.1.2",
+    "chai-as-promised": "^8.0.2",
     "litesvm": "^0.5.0",
     "mocha": "^10.0.0",
     "ts-mocha": "^10.0.0",
